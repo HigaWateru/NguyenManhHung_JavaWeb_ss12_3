@@ -1,0 +1,12 @@
+Lợi ích:
+1. Dễ bảo trì:
+Không cần sửa code Java khi thay đổi, chỉ sửa 1 file config
+
+2. Tách biệt cấu trúc và logic
+Code Java xử lý nghiệp vụ
+file properties chứa cấu hình
+
+3. Dễ deploy nhiều môi trường
+
+4. Tăng tính linh hoạt
+Có thể đổi giá trị mà không cần build lại code
